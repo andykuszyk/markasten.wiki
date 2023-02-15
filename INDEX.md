@@ -1,9 +1,9 @@
 # Index
-## formatting
+## Formatting
 - [Tags](tags)
 
-## markasten
+## Markasten
 - [Tags](tags)
 
-## tags
+## Tags
 - [Tags](tags)
